@@ -1,0 +1,23 @@
+{
+  "version": "v1.6.2",
+  "sha": "25407881a10c5821f4cc4afa72878212b58c8b84",
+  "epoch": 1796386066,
+  "bundle": "update/merope.tar.gz",
+  "sha256": "0ba42d9b10482f276af579ff45a55e9775a1f744e37ba2c395c9ae2331429b4d",
+  "channels": {
+    "stable": {
+      "version": "v1.6.2",
+      "sha": "25407881a10c5821f4cc4afa72878212b58c8b84",
+      "epoch": 1796386066,
+      "bundle": "update/merope.tar.gz",
+      "sha256": "0ba42d9b10482f276af579ff45a55e9775a1f744e37ba2c395c9ae2331429b4d"
+    },
+    "beta": {
+      "version": "v1.7.2",
+      "sha": "d806a16b7d7fe975a85da678cf89aaf8b8d3dc2d",
+      "epoch": 1796406155,
+      "bundle": "update/v1.7.2/merope.tar.gz",
+      "sha256": "0e231b08de5b191a2ddc3caf8c4b5d3de06c13b899ca0caac438ae722183049b"
+    }
+  }
+}
